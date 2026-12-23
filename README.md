@@ -2,7 +2,7 @@
 
 A Discord assistant I built in Python for Casa Trades, my trading education community. It answers members' questions with a large language model, keeps their trading journals, and controls who can use which features.
 
-The code holds business logic, so the main repository is private. This page explains how it works. I am happy to walk through the code in an interview.
+The full bot holds business logic, so that repository is private. This page explains how it works, and [samples/access_limits_ai.py](samples/access_limits_ai.py) shows real code from it: access checks, usage limits, database calls and the AI handler. I am happy to walk through the rest in an interview.
 
 **By:** Adam Faheem, B.S. Cybersecurity, Maryville University (expected May 2028)  
 **LinkedIn:** [linkedin.com/in/adamfaheem](https://www.linkedin.com/in/adamfaheem)
